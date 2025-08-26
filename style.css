@@ -114,7 +114,8 @@ margin-top: 20px;
 }
       @media screen and (max-width: 400px) {
         main {
-          margin-top: 60px;
+          margin-top: 40px;
         }
 
       }
+
